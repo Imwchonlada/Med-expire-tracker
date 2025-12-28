@@ -1,0 +1,7 @@
+{
+  "name": "Med-Expire Tracker",
+  "description": "A comprehensive medicine expiry tracking system with AI-powered OCR, Excel support, and color-coded alerts based on remaining shelf life.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
